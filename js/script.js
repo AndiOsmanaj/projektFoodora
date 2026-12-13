@@ -7,3 +7,24 @@ document.querySelectorAll(".toggle-password").forEach(function (button) {
         button.textContent = show ? "Hide" : "Show";
     });
 });
+
+// Check that the two passwords match (Register page)
+var signupForm = document.getElementById("signupForm");
+if (signupForm) {
+    var password = document.getElementById("signupPassword");
+    var confirmation = document.getElementById("signupPasswordConfirm");
+
+    signupForm.addEventListener("submit", function (e) {
+        if (password.value !== confirmation.value) {
+            e.preventDefault();
+            confirmation.setCustomValidity("Passwords do not match.");
+            confirmation.reportValidity();
+        } else {
+            confirmation.setCustomValidity("");
+        }
+    });
+
+    confirmation.addEventListener("input", function () {
+        confirmation.setCustomValidity("");
+    });
+}
