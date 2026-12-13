@@ -4,5 +4,5 @@ Food delivery website (HTML, CSS, JavaScript).
 
 ## Struktura
 
-- `index.html`, `restaurants.html`, `about.html`, `login.html`, `register.html` (CSS brenda secilës faqe, në `<style>`)
+- `index.html`, `restaurants.html`, `about.html`, `login.html`, `register.html`
 - `js/script.js`
