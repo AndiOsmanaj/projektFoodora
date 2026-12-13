@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -110,6 +111,124 @@ footer span {
 footer p {
     color: #d4c8e0;
     margin-top: 10px;
+}
+
+.hero {
+    background-color: #211333;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 70px 8%;
+    gap: 35px;
+}
+
+.hero-text {
+    max-width: 500px;
+}
+
+.hero-text h2 {
+    font-size: 48px;
+    margin: 20px 0;
+}
+
+.hero-text h2 span {
+    color: #a77be0;
+}
+
+.hero-text p {
+    color: #d4c8e0;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.hero span {
+    font-size: 27px;
+}
+
+.main-btn {
+    display: inline-block;
+    background-color: #a77be0;
+    color: white;
+    padding: 14px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+}
+
+.main-btn:hover {
+    background-color: #8d60c5;
+}
+
+.hero img {
+    width: 400px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.about {
+    background-color: #eee6f7;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.about h2 {
+    margin-bottom: 15px;
+}
+
+.about p {
+    color: #665875;
+    line-height: 1.7;
+}
+
+.about span {
+    font-size: 30px;
+    color: #6c4199;
+}
+
+@media (max-width: 1000px) {
+    header, .hero {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+    .hero img {
+        width: 320px;
+        height: 260px;
+    }
+}
+
+@media (max-width: 700px) {
+    nav {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    nav .logo,
+    nav .nav-actions {
+        flex: none;
+    }
+
+    nav ul {
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-text h2 {
+        font-size: 36px;
+    }
+
+    .hero img {
+        width: 100%;
+        max-width: 400px;
+    }
 }
 </style>
 </head>
