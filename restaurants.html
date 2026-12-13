@@ -111,6 +111,98 @@ footer p {
     color: #d4c8e0;
     margin-top: 10px;
 }
+
+.restaurants {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.restaurants h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.restaurants .subtitle {
+    color: #a77be0;
+    margin-bottom: 35px;
+}
+
+.food-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.food-card {
+    background-color: white;
+    width: 280px;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px #21133320;
+    text-align: left;
+}
+
+.food-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.food-info {
+    padding: 20px;
+}
+
+.food-info p {
+    color: #777;
+    margin-top: 8px;
+}
+
+.price {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.price span {
+    color: #6c4199;
+    font-weight: bold;
+}
+
+.price a {
+    background-color: #211333;
+    color: white;
+    padding: 9px 18px;
+    border-radius: 20px;
+    text-decoration: none;
+}
+
+@media (max-width: 1000px) {
+    header, .restaurants {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+}
+
+@media (max-width: 700px) {
+    nav {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    nav .logo,
+    nav .nav-actions {
+        flex: none;
+    }
+
+    nav ul {
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
 </style>
 </head>
 <body>
