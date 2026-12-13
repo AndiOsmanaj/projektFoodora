@@ -8,20 +8,34 @@ document.querySelectorAll(".toggle-password").forEach(function (button) {
     });
 });
 
-// Check that the two passwords match (Register page)
+// Demo login
+var loginForm = document.getElementById("loginForm");
+if (loginForm) {
+    loginForm.addEventListener("submit", function (e) {
+        e.preventDefault();
+        alert("Welcome to Foodora! Real login requires backend authentication.");
+        window.location.href = "index.html";
+    });
+}
+
+// Demo register
 var signupForm = document.getElementById("signupForm");
 if (signupForm) {
     var password = document.getElementById("signupPassword");
     var confirmation = document.getElementById("signupPasswordConfirm");
 
     signupForm.addEventListener("submit", function (e) {
+        e.preventDefault();
+
         if (password.value !== confirmation.value) {
-            e.preventDefault();
             confirmation.setCustomValidity("Passwords do not match.");
             confirmation.reportValidity();
-        } else {
-            confirmation.setCustomValidity("");
+            return;
         }
+
+        confirmation.setCustomValidity("");
+        alert("Your account form is ready! Saving accounts requires backend authentication.");
+        window.location.href = "login.html";
     });
 
     confirmation.addEventListener("input", function () {
