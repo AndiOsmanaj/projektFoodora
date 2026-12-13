@@ -213,6 +213,23 @@ footer p {
     font-weight: bold;
 }
 
+.form-group {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 15px;
+    text-align: left;
+    font-size: 14px;
+    color: #665875;
+}
+
+.form-group label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
 @media (max-width: 1000px) {
     header {
         padding-left: 5%;
@@ -269,6 +286,18 @@ footer p {
         <form id="signupForm">
             <input type="text" placeholder="Your name" autocomplete="name" required>
             <input type="email" placeholder="Enter your email" autocomplete="email" required>
+            <select required>
+                <option value="" disabled selected>Select your city</option>
+                <option>Tirana</option>
+                <option>Prishtina</option>
+                <option>Skopje</option>
+                <option>Other</option>
+            </select>
+            <div class="form-group">
+                <span>Gender:</span>
+                <label><input type="radio" name="gender" value="female" required> Female</label>
+                <label><input type="radio" name="gender" value="male"> Male</label>
+            </div>
             <input type="password" id="signupPassword" placeholder="Create a password" autocomplete="new-password" minlength="8" required>
             <input type="password" id="signupPasswordConfirm" placeholder="Confirm your password" autocomplete="new-password" minlength="8" required>
             <button type="submit" class="login-submit">Create Account</button>
@@ -290,3 +319,7 @@ footer p {
 
 </body>
 </html>
+git pull
+git add register.html
+git commit -m "Shtova select dhe radio ne Register"
+git push
