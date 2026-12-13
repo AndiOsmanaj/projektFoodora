@@ -5,6 +5,113 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>foodora - Food Delivery</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M40 12h-8c-9 0-14 6-14 15v4h-6v8h6v14h9V39h11l2-8H27v-4c0-4 2-7 6-7h7z' fill='%23c084fc'/%3E%3Ccircle cx='48' cy='48' r='5' fill='%23a77be0'/%3E%3C/svg%3E">
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f8f6fb;
+    color: #211333;
+}
+
+header {
+    background-color: #211333;
+    padding: 20px 8%;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+nav .logo,
+nav .nav-actions {
+    flex: 1;
+}
+
+.logo {
+    color: white;
+    font-size: 35px;
+}
+
+.logo span {
+    color: #a77be0;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    justify-content: center;
+}
+
+.nav-actions {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 12px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+nav ul li a:hover {
+    color: #a77be0;
+}
+
+.nav-btn {
+    background-color: #a77be0;
+    color: white;
+    padding: 12px 22px;
+    text-decoration: none;
+    border-radius: 25px;
+}
+
+.login-btn {
+    display: inline-block;
+    text-decoration: none;
+    background: transparent;
+    color: white;
+    border: 2px solid #a77be0;
+    padding: 10px 25px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.login-btn:hover {
+    background-color: #a77be0;
+}
+
+footer {
+    background-color: #211333;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+footer h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+footer span {
+    color: #a77be0;
+}
+
+footer p {
+    color: #d4c8e0;
+    margin-top: 10px;
+}
+</style>
 </head>
 <body>
 
