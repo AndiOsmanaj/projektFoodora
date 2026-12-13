@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>foodora - Register</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M40 12h-8c-9 0-14 6-14 15v4h-6v8h6v14h9V39h11l2-8H27v-4c0-4 2-7 6-7h7z' fill='%23c084fc'/%3E%3Ccircle cx='48' cy='48' r='5' fill='%23a77be0'/%3E%3C/svg%3E">
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f8f6fb;
+    color: #211333;
+}
+
+header {
+    background-color: #211333;
+    padding: 20px 8%;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+nav .logo,
+nav .nav-actions {
+    flex: 1;
+}
+
+.logo {
+    color: white;
+    font-size: 35px;
+}
+
+.logo span {
+    color: #a77be0;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    justify-content: center;
+}
+
+.nav-actions {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 12px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+nav ul li a:hover {
+    color: #a77be0;
+}
+
+.nav-btn {
+    background-color: #a77be0;
+    color: white;
+    padding: 12px 22px;
+    text-decoration: none;
+    border-radius: 25px;
+}
+
+.login-btn {
+    display: inline-block;
+    text-decoration: none;
+    background: transparent;
+    color: white;
+    border: 2px solid #a77be0;
+    padding: 10px 25px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.login-btn:hover {
+    background-color: #a77be0;
+}
+
+footer {
+    background-color: #211333;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+footer h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+footer span {
+    color: #a77be0;
+}
+
+footer p {
+    color: #d4c8e0;
+    margin-top: 10px;
+}
+
+/* LOGIN / REGISTER */
+
+.auth-page {
+    background-color: #211333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 15px;
+    min-height: 70vh;
+}
+
+.login-box {
+    background-color: white;
+    width: 380px;
+    max-width: 100%;
+    padding: 35px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    animation: popup 0.3s ease;
+}
+
+@keyframes popup {
+    from { transform: scale(0.8); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+.login-box h2 {
+    color: #211333;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.login-box h2 span {
+    color: #a77be0;
+}
+
+.login-box p {
+    color: #777;
+    margin-bottom: 25px;
+    font-size: 14px;
+}
+
+.login-box input[type="text"],
+.login-box input[type="email"],
+.login-box input[type="password"],
+.login-box select {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    outline: none;
+    font-size: 15px;
+    background-color: white;
+    color: #211333;
+}
+
+.login-box input:focus,
+.login-box select:focus {
+    border-color: #a77be0;
+    box-shadow: 0 0 5px #a77be055;
+}
+
+.forgot {
+    display: block;
+    text-align: right;
+    color: #8d60c5;
+    text-decoration: none;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.login-submit {
+    width: 100%;
+    padding: 13px;
+    background-color: #211333;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-submit:hover {
+    background-color: #a77be0;
+}
+
+.signup-text {
+    margin-top: 20px;
+    font-size: 14px;
+    color: #777;
+}
+
+.signup-text a {
+    color: #8d60c5;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+@media (max-width: 1000px) {
+    header {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+}
+
+@media (max-width: 700px) {
+    nav {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    nav .logo,
+    nav .nav-actions {
+        flex: none;
+    }
+
+    nav ul {
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+</style>
+</head>
+<body>
+
+<header>
+    <nav>
+        <h1 class="logo">foodora<span>.</span></h1>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="restaurants.html">Restaurants</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+            <a href="restaurants.html" class="nav-btn">Order Now</a>
+            <a href="login.html" class="login-btn">Login</a>
+        </div>
+    </nav>
+</header>
+
+<main>
+<section class="auth-page">
+    <article class="login-box">
+        <h2>Join foodora<span>.</span></h2>
+        <p>Create an account to order your favorite food.</p>
+
+        <form id="signupForm">
+            <input type="text" placeholder="Your name" autocomplete="name" required>
+            <input type="email" placeholder="Enter your email" autocomplete="email" required>
+            <input type="password" id="signupPassword" placeholder="Create a password" autocomplete="new-password" minlength="8" required>
+            <input type="password" id="signupPasswordConfirm" placeholder="Confirm your password" autocomplete="new-password" minlength="8" required>
+            <button type="submit" class="login-submit">Create Account</button>
+        </form>
+
+        <div class="signup-text">
+            Already have an account?
+            <a href="login.html">Login</a>
+        </div>
+    </article>
+</section>
+</main>
+
+<footer id="contact">
+    <h2>foodora<span>.</span></h2>
+    <p>Good food. Good mood. Delivered to you.</p>
+    <p>&copy; 2026 foodora. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
